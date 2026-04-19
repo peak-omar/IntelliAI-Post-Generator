@@ -7,10 +7,10 @@ This tool, **IntelliAI Post Generator**, is designed to assist Social Media infl
 </p>
 
 ## Overview
-Imagine Muhammad Ghulam Jillani, a Social Media influencer, seeking to keep his posts consistent and engaging. With IntelliAI, he can input past Social Media posts, allowing the system to learn and replicate his unique tone and style. By selecting parameters such as topic, length, language, tone, and even emojis, he can effortlessly generate new posts that resonate with his audience.
+Imagine Omar Francisco, a Social Media influencer, seeking to keep his posts consistent and engaging. With IntelliAI, he can input past Social Media posts, allowing the system to learn and replicate his unique tone and style. By selecting parameters such as topic, length, language, tone, and even emojis, he can effortlessly generate new posts that resonate with his audience.
 
 ## Features
-- **Customizable Post Generation**: Choose from various options, including post length, language (e.g., English, Hinglish), tone, and emoji for a personalized touch.
+- **Customizable Post Generation**: Choose from various options, including post length, language (e.g., English, spanish), tone, and emoji for a personalized touch.
 - **Automatic Hashtag Suggestions**: Receive relevant hashtag suggestions based on the selected topic.
 - **Post Editing and Previewing**: Edit generated posts and preview them with reactions to gauge engagement potential.
 - **Copy to Clipboard and Save Options**: Easily copy generated posts to the clipboard or save them as text files.
@@ -54,16 +54,7 @@ Imagine Muhammad Ghulam Jillani, a Social Media influencer, seeking to keep his 
     OPENAI_API_KEY=your_openai_api_key_here
     ```
 ### Repository
-The source code for IntelliAI Post Generator can be found on [GitHub](https://github.com/MGJillaniMughal/IntelliAI-Post-Generator.git).
+The source code for IntelliAI Post Generator can be found on [GitHub](https://github.com/peak-omar/IntelliAI-Post-Generator.git).
 
 ### License and Attribution
-
-Apache License
-
-IntelliAI Post Generator Copyright (C) Jillani SoftTech. All rights reserved.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
-
-1. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-2. Commercial use of this software is prohibited without prior written permission.
 
